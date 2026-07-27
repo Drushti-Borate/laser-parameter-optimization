@@ -1,0 +1,30 @@
+{
+    "prediction_id": "PRED-0004",
+    "timestamp": "2026-07-27T16:40:03.685058",
+    "model_name": "Gradient Boosting Regressor",
+    "prediction_time": "5.15 ms",
+    "inputs": {
+        "Material": "Ti6Al4V",
+        "Laser Power (W)": 40.0,
+        "Pulse Frequency (Hz)": 30000.0,
+        "Pulse Duration (ns)": 100.0,
+        "Scan Speed (mm/min)": 1200.0,
+        "Hatch Spacing (\u00b5m)": 40.0,
+        "No. of Passes": 3,
+        "Spot Diameter (\u00b5m)": 50.0
+    },
+    "outputs": {
+        "Dimple Diameter (\u00b5m)": 148.17439259631047,
+        "Dimple Depth (\u00b5m)": 40.89938618349355,
+        "HAZ (\u00b5m)": 23.498881839809883,
+        "Spatter Index": 5.981192998286372,
+        "Surface Roughness Ra (\u00b5m)": 1.892835125943332,
+        "MRR (mm3/min)": 17.210504237686443
+    },
+    "model_info": {
+        "algorithm": "Gradient Boosting Regression",
+        "optimized_for": "Nanosecond Laser Processing",
+        "accuracy": "High"
+    },
+    "status": "Success"
+}

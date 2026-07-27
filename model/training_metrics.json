@@ -1,0 +1,20 @@
+{
+    "metrics": {
+        "Random Forest Regressor": {
+            "R2 Score": 0.8833238335715597,
+            "MAE": 1.5547740250000004,
+            "RMSE": 2.432986965496237
+        },
+        "Extra Trees Regressor": {
+            "R2 Score": 0.8842070853061669,
+            "MAE": 1.4666557583333324,
+            "RMSE": 2.282348746186244
+        },
+        "Gradient Boosting Regressor": {
+            "R2 Score": 0.9744615620400637,
+            "MAE": 0.8104029112618513,
+            "RMSE": 1.2368377624759952
+        }
+    },
+    "best_model": "Gradient Boosting Regressor"
+}

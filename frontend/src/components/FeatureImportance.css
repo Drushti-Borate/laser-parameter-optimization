@@ -1,0 +1,93 @@
+.feature-section {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.fi-note {
+  color: #94a3b8;
+  font-style: italic;
+  font-size: 0.8rem;
+}
+
+.fi-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-md);
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .fi-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fi-chart-wrap {
+  height: 450px;
+  display: flex;
+  align-items: center;
+}
+
+.fi-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fi-legend-item {
+  display: grid;
+  grid-template-columns: 24px 1fr auto auto;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.fi-rank {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fi-bar-bg {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.fi-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
+  border-radius: 99px;
+  transition: width 0.8s cubic-bezier(0.16,1,0.3,1);
+}
+
+.fi-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 130px;
+}
+
+.fi-score {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  min-width: 36px;
+  text-align: right;
+}

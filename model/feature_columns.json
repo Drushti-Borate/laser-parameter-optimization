@@ -1,0 +1,20 @@
+{
+    "features": [
+        "Material",
+        "Laser Power (W)",
+        "Pulse Frequency (Hz)",
+        "Pulse Duration (ns)",
+        "Scan Speed (mm/min)",
+        "Hatch Spacing (\u00b5m)",
+        "No. of Passes",
+        "Spot Diameter (\u00b5m)"
+    ],
+    "targets": [
+        "Dimple Diameter (\u00b5m)",
+        "Dimple Depth (\u00b5m)",
+        "HAZ (\u00b5m)",
+        "Spatter Index",
+        "Surface Roughness Ra (\u00b5m)",
+        "MRR (mm3/min)"
+    ]
+}
