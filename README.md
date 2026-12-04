@@ -82,6 +82,14 @@ flowchart TD
     B --> A
     A --> F[Charts and Reports]
 ```
+flowchart TD
+    A[React Dashboard] --> B[FastAPI REST Service]
+    B --> C[ML Inference Service]
+    D[Saved Model Artifacts] --> C
+    C --> B
+    B --> E[JSON History Storage]
+    B --> A
+    A --> F[Charts and Reports]
 
 ## 📂 Project Structure
 
