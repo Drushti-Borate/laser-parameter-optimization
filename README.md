@@ -72,15 +72,24 @@ Results recorded in `model/training_metrics.json`:
 
 ## 🏗️ System Architecture
 
+## 🏗️ System Architecture
+
 ```mermaid
-flowchart TD
-    A[React Dashboard] --> B[FastAPI REST Service]
-    B --> C[ML Inference Service]
-    D[Saved Model Artifacts] --> C
+graph TD
+    A["React Dashboard"] --> B["FastAPI REST Service"]
+    B --> C["ML Inference Service"]
+    D["Saved Model Artifacts"] --> C
     C --> B
-    B --> E[JSON History Storage]
+    B --> E["JSON History Storage"]
     B --> A
-    A --> F[Charts and Reports]
+    A --> F["Charts and Reports"]
+
+    style A fill:#2563eb,color:#fff
+    style B fill:#059669,color:#fff
+    style C fill:#7c3aed,color:#fff
+    style D fill:#d97706,color:#fff
+    style E fill:#475569,color:#fff
+    style F fill:#db2777,color:#fff
 ```
 
 ## 📂 Project Structure
